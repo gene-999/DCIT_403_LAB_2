@@ -1,0 +1,172 @@
+2026-01-29 11:12:08,191 - Authentication failed: not-authorized
+2026-01-29 11:12:09,188 - JID set to: ebaidoo049@xmpp.jp/14185520315587874734719650531
+2026-01-29 11:12:09,189 - Agent ebaidoo049@xmpp.jp connected and authenticated.
+2026-01-29 11:12:09,191 - Disaster Detected | Type: Storm | Severity: MEDIUM
+2026-01-29 11:12:14,193 - Disaster Detected | Type: Landslide | Severity: LOW
+2026-01-29 11:12:19,192 - Disaster Detected | Type: Earthquake | Severity: LOW
+2026-01-29 11:12:24,192 - Disaster Detected | Type: Landslide | Severity: MEDIUM
+2026-01-29 11:12:29,193 - Disaster Detected | Type: Earthquake | Severity: MEDIUM
+2026-01-29 11:12:34,192 - Disaster Detected | Type: Flood | Severity: CRITICAL
+2026-01-29 11:12:39,193 - Disaster Detected | Type: Flood | Severity: MEDIUM
+2026-01-29 11:12:44,192 - Disaster Detected | Type: Fire | Severity: MEDIUM
+2026-01-29 11:12:49,193 - Disaster Detected | Type: Flood | Severity: MEDIUM
+2026-01-29 11:12:54,194 - Disaster Detected | Type: Landslide | Severity: MEDIUM
+2026-01-29 11:12:59,194 - Disaster Detected | Type: Virus Outbreak | Severity: MEDIUM
+2026-01-29 11:13:04,193 - Disaster Detected | Type: Flood | Severity: MEDIUM
+2026-01-29 11:13:09,192 - Disaster Detected | Type: Storm | Severity: LOW
+2026-01-29 11:13:14,193 - Disaster Detected | Type: Storm | Severity: HIGH
+2026-01-29 11:13:19,192 - Disaster Detected | Type: Earthquake | Severity: LOW
+2026-01-29 11:13:24,192 - Disaster Detected | Type: Flood | Severity: LOW
+2026-01-29 11:13:29,193 - Disaster Detected | Type: Fire | Severity: MEDIUM
+2026-01-29 11:13:34,192 - Disaster Detected | Type: Storm | Severity: MEDIUM
+2026-01-29 11:13:39,193 - Disaster Detected | Type: Earthquake | Severity: HIGH
+2026-01-29 11:13:44,193 - Disaster Detected | Type: Virus Outbreak | Severity: HIGH
+2026-01-29 11:13:49,192 - Disaster Detected | Type: Earthquake | Severity: LOW
+2026-01-29 11:13:54,192 - Disaster Detected | Type: Storm | Severity: MEDIUM
+2026-01-29 11:13:59,192 - Disaster Detected | Type: Virus Outbreak | Severity: LOW
+2026-01-29 11:14:04,192 - Disaster Detected | Type: Earthquake | Severity: CRITICAL
+2026-01-29 11:14:09,192 - Disaster Detected | Type: Storm | Severity: MEDIUM
+2026-01-29 11:14:14,192 - Disaster Detected | Type: Flood | Severity: LOW
+2026-01-29 11:14:19,192 - Disaster Detected | Type: Virus Outbreak | Severity: HIGH
+2026-01-29 11:14:24,192 - Disaster Detected | Type: Storm | Severity: HIGH
+2026-01-29 11:14:29,192 - Disaster Detected | Type: Landslide | Severity: MEDIUM
+2026-01-29 11:14:34,193 - Disaster Detected | Type: Landslide | Severity: LOW
+2026-01-29 11:14:39,192 - Disaster Detected | Type: Earthquake | Severity: HIGH
+2026-01-29 11:14:44,192 - Disaster Detected | Type: Earthquake | Severity: LOW
+2026-01-29 11:14:49,193 - Disaster Detected | Type: Virus Outbreak | Severity: MEDIUM
+2026-01-29 11:14:54,194 - Disaster Detected | Type: Virus Outbreak | Severity: MEDIUM
+2026-01-29 11:14:59,192 - Disaster Detected | Type: Flood | Severity: HIGH
+2026-01-29 11:15:04,192 - Disaster Detected | Type: Virus Outbreak | Severity: LOW
+2026-01-29 11:15:09,193 - Disaster Detected | Type: Landslide | Severity: LOW
+2026-01-29 11:15:14,191 - Disaster Detected | Type: Flood | Severity: HIGH
+2026-01-29 11:15:19,193 - Disaster Detected | Type: Flood | Severity: MEDIUM
+2026-01-29 11:15:24,193 - Disaster Detected | Type: Virus Outbreak | Severity: LOW
+2026-01-29 11:15:29,192 - Disaster Detected | Type: Flood | Severity: MEDIUM
+2026-01-29 11:15:34,192 - Disaster Detected | Type: Flood | Severity: MEDIUM
+2026-01-29 11:15:39,192 - Disaster Detected | Type: Storm | Severity: LOW
+2026-01-29 11:15:44,192 - Disaster Detected | Type: Virus Outbreak | Severity: LOW
+2026-01-29 11:15:49,192 - Disaster Detected | Type: Virus Outbreak | Severity: LOW
+2026-01-29 11:15:54,192 - Disaster Detected | Type: Earthquake | Severity: CRITICAL
+2026-01-29 11:15:59,192 - Disaster Detected | Type: Landslide | Severity: LOW
+2026-01-29 11:16:04,192 - Disaster Detected | Type: Earthquake | Severity: MEDIUM
+2026-01-29 11:16:09,192 - Disaster Detected | Type: Landslide | Severity: LOW
+2026-01-29 11:16:14,192 - Disaster Detected | Type: Virus Outbreak | Severity: MEDIUM
+2026-01-29 11:16:19,192 - Disaster Detected | Type: Landslide | Severity: MEDIUM
+2026-01-29 11:16:24,192 - Disaster Detected | Type: Landslide | Severity: HIGH
+2026-01-29 11:16:29,192 - Disaster Detected | Type: Flood | Severity: HIGH
+2026-01-29 11:16:34,193 - Disaster Detected | Type: Flood | Severity: HIGH
+2026-01-29 11:16:39,192 - Disaster Detected | Type: Flood | Severity: LOW
+2026-01-29 11:16:44,192 - Disaster Detected | Type: Earthquake | Severity: LOW
+2026-01-29 11:16:49,192 - Disaster Detected | Type: Storm | Severity: HIGH
+2026-01-29 11:16:54,194 - Disaster Detected | Type: Landslide | Severity: MEDIUM
+2026-01-29 11:16:59,193 - Disaster Detected | Type: Earthquake | Severity: MEDIUM
+2026-01-29 11:17:04,192 - Disaster Detected | Type: Landslide | Severity: LOW
+2026-01-29 11:17:09,191 - Disaster Detected | Type: Flood | Severity: CRITICAL
+2026-01-29 11:17:14,192 - Disaster Detected | Type: Landslide | Severity: LOW
+2026-01-29 11:17:19,192 - Disaster Detected | Type: Virus Outbreak | Severity: MEDIUM
+2026-01-29 11:17:24,192 - Disaster Detected | Type: Earthquake | Severity: LOW
+2026-01-29 11:17:29,192 - Disaster Detected | Type: Landslide | Severity: HIGH
+2026-01-29 11:17:34,192 - Disaster Detected | Type: Virus Outbreak | Severity: LOW
+2026-01-29 11:17:39,192 - Disaster Detected | Type: Virus Outbreak | Severity: LOW
+2026-01-29 11:17:44,193 - Disaster Detected | Type: Storm | Severity: CRITICAL
+2026-01-29 11:17:49,192 - Disaster Detected | Type: Landslide | Severity: LOW
+2026-01-29 11:17:54,192 - Disaster Detected | Type: Virus Outbreak | Severity: MEDIUM
+2026-01-29 11:17:59,192 - Disaster Detected | Type: Flood | Severity: MEDIUM
+2026-01-29 11:18:04,192 - Disaster Detected | Type: Earthquake | Severity: CRITICAL
+2026-01-29 11:18:09,192 - Disaster Detected | Type: Flood | Severity: CRITICAL
+2026-01-29 11:18:14,193 - Disaster Detected | Type: Earthquake | Severity: HIGH
+2026-01-29 11:18:19,193 - Disaster Detected | Type: Storm | Severity: MEDIUM
+2026-01-29 11:18:24,192 - Disaster Detected | Type: Earthquake | Severity: CRITICAL
+2026-01-29 11:18:29,192 - Disaster Detected | Type: Earthquake | Severity: HIGH
+2026-01-29 11:18:34,192 - Disaster Detected | Type: Storm | Severity: HIGH
+2026-01-29 11:18:39,192 - Disaster Detected | Type: Storm | Severity: LOW
+2026-01-29 11:18:44,192 - Disaster Detected | Type: Earthquake | Severity: LOW
+2026-01-29 11:18:49,193 - Disaster Detected | Type: Fire | Severity: MEDIUM
+2026-01-29 11:18:54,193 - Disaster Detected | Type: Landslide | Severity: LOW
+2026-01-29 11:18:59,192 - Disaster Detected | Type: Virus Outbreak | Severity: LOW
+2026-01-29 11:19:04,192 - Disaster Detected | Type: Virus Outbreak | Severity: LOW
+2026-01-29 11:19:09,192 - Disaster Detected | Type: Earthquake | Severity: LOW
+2026-01-29 11:19:14,192 - Disaster Detected | Type: Earthquake | Severity: MEDIUM
+2026-01-29 11:19:19,192 - Disaster Detected | Type: Flood | Severity: MEDIUM
+2026-01-29 11:19:24,192 - Disaster Detected | Type: Earthquake | Severity: LOW
+2026-01-29 11:19:29,193 - Disaster Detected | Type: Virus Outbreak | Severity: MEDIUM
+2026-01-29 11:19:34,192 - Disaster Detected | Type: Landslide | Severity: LOW
+2026-01-29 11:19:39,192 - Disaster Detected | Type: Fire | Severity: LOW
+2026-01-29 11:19:44,192 - Disaster Detected | Type: Landslide | Severity: MEDIUM
+2026-01-29 11:19:49,192 - Disaster Detected | Type: Storm | Severity: HIGH
+2026-01-29 11:19:54,192 - Disaster Detected | Type: Storm | Severity: HIGH
+2026-01-29 11:19:59,192 - Disaster Detected | Type: Landslide | Severity: LOW
+2026-01-29 11:20:04,192 - Disaster Detected | Type: Earthquake | Severity: LOW
+2026-01-29 11:20:09,192 - Disaster Detected | Type: Storm | Severity: LOW
+2026-01-29 11:20:14,192 - Disaster Detected | Type: Storm | Severity: MEDIUM
+2026-01-29 11:20:19,193 - Disaster Detected | Type: Storm | Severity: LOW
+2026-01-29 11:20:24,192 - Disaster Detected | Type: Earthquake | Severity: CRITICAL
+2026-01-29 11:20:29,192 - Disaster Detected | Type: Virus Outbreak | Severity: MEDIUM
+2026-01-29 11:20:34,192 - Disaster Detected | Type: Flood | Severity: CRITICAL
+2026-01-29 11:20:39,192 - Disaster Detected | Type: Earthquake | Severity: HIGH
+2026-01-29 11:20:44,192 - Disaster Detected | Type: Fire | Severity: LOW
+2026-01-29 11:20:49,191 - Disaster Detected | Type: Virus Outbreak | Severity: MEDIUM
+2026-01-29 11:20:54,191 - Disaster Detected | Type: Flood | Severity: LOW
+2026-01-29 11:20:59,192 - Disaster Detected | Type: Fire | Severity: LOW
+2026-01-29 11:21:04,192 - Disaster Detected | Type: Storm | Severity: CRITICAL
+2026-01-29 11:21:09,193 - Disaster Detected | Type: Virus Outbreak | Severity: LOW
+2026-01-29 11:21:14,192 - Disaster Detected | Type: Landslide | Severity: LOW
+2026-01-29 11:21:19,192 - Disaster Detected | Type: Flood | Severity: HIGH
+2026-01-29 11:21:24,192 - Disaster Detected | Type: Fire | Severity: CRITICAL
+2026-01-29 11:21:29,192 - Disaster Detected | Type: Landslide | Severity: MEDIUM
+2026-01-29 11:21:34,192 - Disaster Detected | Type: Storm | Severity: MEDIUM
+2026-01-29 11:21:39,192 - Disaster Detected | Type: Flood | Severity: LOW
+2026-01-29 11:21:44,192 - Disaster Detected | Type: Earthquake | Severity: LOW
+2026-01-29 11:21:49,192 - Disaster Detected | Type: Earthquake | Severity: LOW
+2026-01-29 11:21:54,192 - Disaster Detected | Type: Flood | Severity: LOW
+2026-01-29 11:21:59,192 - Disaster Detected | Type: Landslide | Severity: MEDIUM
+2026-01-29 11:22:04,193 - Disaster Detected | Type: Fire | Severity: LOW
+2026-01-29 11:22:09,192 - Disaster Detected | Type: Flood | Severity: HIGH
+2026-01-29 11:22:14,192 - Disaster Detected | Type: Landslide | Severity: HIGH
+2026-01-29 11:22:19,192 - Disaster Detected | Type: Fire | Severity: MEDIUM
+2026-01-29 11:22:24,192 - Disaster Detected | Type: Flood | Severity: MEDIUM
+2026-01-29 11:22:29,192 - Disaster Detected | Type: Landslide | Severity: LOW
+2026-01-29 11:22:34,192 - Disaster Detected | Type: Flood | Severity: MEDIUM
+2026-01-29 11:22:39,191 - Disaster Detected | Type: Storm | Severity: MEDIUM
+2026-01-29 11:22:44,192 - Disaster Detected | Type: Earthquake | Severity: MEDIUM
+2026-01-29 11:22:49,191 - Disaster Detected | Type: Flood | Severity: MEDIUM
+2026-01-29 11:22:54,192 - Disaster Detected | Type: Landslide | Severity: LOW
+2026-01-29 11:22:59,192 - Disaster Detected | Type: Earthquake | Severity: LOW
+2026-01-29 11:23:04,192 - Disaster Detected | Type: Flood | Severity: MEDIUM
+2026-01-29 11:23:06,796 - Task was destroyed but it is pending!
+task: <Task cancelling name='Task-12' coro=<CyclicBehaviour._start() running at /usr/local/python/3.12.1/lib/python3.12/site-packages/spade/behaviour.py:140> wait_for=<Future pending cb=[Task.task_wakeup()]> cb=[gather.<locals>._done_callback() at /usr/local/python/3.12.1/lib/python3.12/asyncio/tasks.py:767]>
+2026-01-29 11:23:06,796 - Task was destroyed but it is pending!
+task: <Task pending name='Task-24' coro=<XEP_0199._keepalive() running at /usr/local/python/3.12.1/lib/python3.12/site-packages/slixmpp/plugins/xep_0199/ping.py:152> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2026-01-29 11:39:21,597 - Authentication failed: not-authorized
+2026-01-29 11:39:22,590 - JID set to: ebaidoo049@xmpp.jp/5660523421667755323720276195
+2026-01-29 11:39:22,590 - Agent ebaidoo049@xmpp.jp connected and authenticated.
+2026-01-29 11:39:22,591 - Disaster Detected | Type: Landslide | Severity: LOW
+2026-01-29 11:39:27,591 - Disaster Detected | Type: Earthquake | Severity: LOW
+2026-01-29 11:39:32,592 - Disaster Detected | Type: Fire | Severity: LOW
+2026-01-29 11:39:37,592 - Disaster Detected | Type: Virus Outbreak | Severity: MEDIUM
+2026-01-29 11:39:42,592 - Disaster Detected | Type: Earthquake | Severity: LOW
+2026-01-29 11:39:47,593 - Disaster Detected | Type: Storm | Severity: LOW
+2026-01-29 11:39:52,592 - Disaster Detected | Type: Flood | Severity: HIGH
+2026-01-29 11:39:57,591 - Disaster Detected | Type: Flood | Severity: LOW
+2026-01-29 11:40:02,593 - Disaster Detected | Type: Earthquake | Severity: HIGH
+2026-01-29 11:40:07,594 - Disaster Detected | Type: Landslide | Severity: MEDIUM
+2026-01-29 11:40:12,593 - Disaster Detected | Type: Fire | Severity: MEDIUM
+2026-01-29 11:40:17,593 - Disaster Detected | Type: Virus Outbreak | Severity: LOW
+2026-01-29 11:40:22,592 - Disaster Detected | Type: Virus Outbreak | Severity: MEDIUM
+2026-01-29 11:40:27,592 - Disaster Detected | Type: Landslide | Severity: LOW
+2026-01-29 11:40:32,593 - Disaster Detected | Type: Earthquake | Severity: LOW
+2026-01-29 11:40:37,592 - Disaster Detected | Type: Fire | Severity: LOW
+2026-01-29 11:40:42,592 - Disaster Detected | Type: Flood | Severity: MEDIUM
+2026-01-29 11:40:47,592 - Disaster Detected | Type: Storm | Severity: LOW
+2026-01-29 11:40:52,593 - Disaster Detected | Type: Virus Outbreak | Severity: LOW
+2026-01-29 11:40:57,592 - Disaster Detected | Type: Landslide | Severity: LOW
+2026-01-29 11:41:02,593 - Disaster Detected | Type: Storm | Severity: HIGH
+2026-01-29 11:41:07,592 - Disaster Detected | Type: Virus Outbreak | Severity: CRITICAL
+2026-01-29 11:41:12,592 - Disaster Detected | Type: Virus Outbreak | Severity: LOW
+2026-01-29 11:41:17,592 - Disaster Detected | Type: Fire | Severity: LOW
+2026-01-29 11:41:22,592 - Disaster Detected | Type: Virus Outbreak | Severity: CRITICAL
+2026-01-29 11:41:27,593 - Disaster Detected | Type: Fire | Severity: HIGH
+2026-01-29 11:41:32,592 - Disaster Detected | Type: Virus Outbreak | Severity: HIGH
+2026-01-29 11:41:37,592 - Disaster Detected | Type: Virus Outbreak | Severity: LOW
+2026-01-29 11:41:38,819 - Task was destroyed but it is pending!
+task: <Task cancelling name='Task-12' coro=<CyclicBehaviour._start() running at /usr/local/python/3.12.1/lib/python3.12/site-packages/spade/behaviour.py:140> wait_for=<Future pending cb=[Task.task_wakeup()]> cb=[gather.<locals>._done_callback() at /usr/local/python/3.12.1/lib/python3.12/asyncio/tasks.py:767]>
